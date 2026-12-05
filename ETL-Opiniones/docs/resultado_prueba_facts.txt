@@ -1,0 +1,4 @@
+Corrida 1: nuevos=15, total=15
+Corrida 2: nuevos=0, total=15
+Por fuente: [('API REST', 5), ('Base de datos', 5), ('CSV', 5)]
+Integridad: ok
